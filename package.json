@@ -25,9 +25,9 @@
     "angular-eslint": "^22.8.0",
     "eslint-plugin-no-implicit-any-function-args": "^1.4.109",
     "eslint-plugin-rxjs-angular-x": "^1.0.1",
-    "eslint-plugin-rxjs-x": "^1.0.6",
+    "eslint-plugin-rxjs-x": "^1.0.7",
     "eslint-plugin-tailwindcss": "^4.4.0",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   },
   "devDependencies": {
     "copyfiles": "^2.4.1",
